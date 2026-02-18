@@ -1,0 +1,13 @@
+{
+    "model_A": {
+        "mean_prediction": 0.0,
+        "mean_latency": 0.7291634877522787,
+        "N": 21
+    },
+    "model_B": {
+        "mean_prediction": 0.0,
+        "mean_latency": 0.9980599085489908,
+        "N": 18
+    },
+    "p_value_latency": 0.4350644109516
+}

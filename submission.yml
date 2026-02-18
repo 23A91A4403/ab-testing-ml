@@ -1,0 +1,15 @@
+setup:
+  - echo "Building Docker images..."
+  - docker-compose build
+
+deploy:
+  - echo "Starting services..."
+  - docker-compose up -d
+
+test:
+  - echo "Running tests..."
+  - docker-compose exec api pytest tests/
+
+analyze:
+  - echo "Running analysis..."
+  - docker-compose exec api python analysis/run_analysis.py
